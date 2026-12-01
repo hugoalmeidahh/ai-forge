@@ -4,6 +4,8 @@ All notable changes to this package are documented here.
 
 ## Unreleased
 
+- Added visual critique and a journey-based UI/UX audit for web interfaces with evidence, accessibility criteria and prioritized findings.
+
 ### AI Forge operational references
 
 - Kept skill instructions and product documentation focused on AI Forge capabilities and standards.

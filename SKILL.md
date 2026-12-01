@@ -23,6 +23,7 @@ Locate AI-Forge, identify the project stack, then load only the standards and sk
 | User journey, interface or visual redesign | `ai-forge-frontend-ui-engineering` plus actual stack standards |
 | Tokens/components or brand rules | `ai-forge-design-design-system` / `ai-forge-design-brand-guidelines` |
 | Banner, poster, icon, generative graphic or GIF | `ai-forge-design-visual-assets` |
+| Critique the visual hierarchy of an existing web screen or audit a journey for usability and accessibility barriers | `ai-forge-design-ui-ux-audit` |
 | Browser verification | `ai-forge-quality-web-testing` |
 | Code review | `ai-forge-core-code-review` plus relevant stack references |
 | MCP server or LLM application adapter | `ai-forge-integrations-mcp-server` / `ai-forge-integrations-llm-api` |

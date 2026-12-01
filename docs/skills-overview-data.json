@@ -330,6 +330,16 @@
     "group": "frontend"
   },
   {
+    "path": "design/ui-ux-audit/SKILL.md",
+    "title": "Crítica visual e auditoria de UI/UX (experimental)",
+    "summary": "Examina composição e hierarquia de uma tela ou barreiras de usabilidade e acessibilidade em uma jornada web.",
+    "when": "Você quer entender por que uma tela parece genérica ou onde uma jornada perde clareza.",
+    "result": "Crítica com uma força e até três ajustes priorizados, ou achados por etapa com evidência e reteste.",
+    "prompt": "Critique a hierarquia visual desta lista de propostas e indique o que preservar.",
+    "requirement": "Declare quais interações foram executadas; imagens permitem apenas avaliação parcial.",
+    "group": "design"
+  },
+  {
     "path": "design/design-system/SKILL.md",
     "title": "Design system",
     "summary": "Organiza tokens, temas e contratos de componentes a partir do sistema existente.",

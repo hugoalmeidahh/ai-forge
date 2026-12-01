@@ -28,7 +28,7 @@ test('builds ordered context', async () => {
 test('validates repository layout and catalogs', async () => {
   const result = await validate();
   assert.equal(result.stacks, 11);
-  assert.equal(result.skills, 45);
+  assert.equal(result.skills, 46);
 });
 
 test('installs copies and refuses divergent overwrite', async () => {
@@ -131,7 +131,9 @@ test('rejects ambiguous stack detection', async () => {
 test('discovers capability scopes without treating them as stacks', async () => {
   const scopes = await discoverScopes();
   for (const scope of ['design', 'quality', 'integrations', 'artifacts', 'frontend']) assert(scopes.includes(scope));
-  assert.deepEqual((await listSkills('design')).map((skill) => skill.scope), ['design', 'design', 'design']);
+  const design = await listSkills('design');
+  assert(design.every((skill) => skill.scope === 'design'));
+  assert(design.some((skill) => skill.installName === 'ai-forge-design-ui-ux-audit'));
   assert(!(await discoverStacks()).includes('design'));
   assert(!scopes.includes('template-stack'));
   assert(!(await listSkills()).some((skill) => skill.installName.includes('template-stack')));
