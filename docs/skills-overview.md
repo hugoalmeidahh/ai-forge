@@ -1,6 +1,6 @@
 # AI Forge — overview e acesso às skills
 
-O AI Forge reúne **45 skills instaláveis** e padrões para **11 stacks**, mais um template de autoria. As skills são instruções e referências para agentes: definem como abordar o trabalho, quais contratos preservar e como verificar a entrega. As ferramentas de execução vêm do ambiente.
+O AI Forge reúne **46 skills instaláveis** e padrões para **11 stacks**, mais um template de autoria. As skills são instruções e referências para agentes: definem como abordar o trabalho, quais contratos preservar e como verificar a entrega. As ferramentas de execução vêm do ambiente.
 
 [README](../README.md) · [Apresentação HTML](../presentation.html) · [Licença MIT](../LICENSE) · [Licenças e atribuições](../THIRD_PARTY_NOTICES.md)
 
@@ -813,6 +813,28 @@ $ai-forge-frontend-html-css-project-standards Revise esta página HTML/CSS quant
 
 ## Design e identidade
 
+### Crítica visual e auditoria de UI/UX (experimental)
+
+**ID:** `ai-forge-design-ui-ux-audit` · [Instruções completas](../design/ui-ux-audit/SKILL.md)
+
+Examina composição e hierarquia de uma tela ou barreiras de usabilidade e acessibilidade em uma jornada web.
+
+- **Quando usar:** Você quer entender por que uma tela parece genérica ou onde uma jornada perde clareza.
+- **Entrega esperada:** Crítica com uma força e até três ajustes priorizados, ou achados por etapa com evidência e reteste.
+- **Condições e limites:** Declare quais interações foram executadas; imagens permitem apenas avaliação parcial.
+
+**Carregar o contexto no checkout:**
+
+```bash
+node bin/forge.js context --skill ai-forge-design-ui-ux-audit
+```
+
+**Exemplo para um agente compatível:**
+
+```text
+$ai-forge-design-ui-ux-audit Critique a hierarquia visual desta lista de propostas e indique o que preservar.
+```
+
 ### Design system
 
 **ID:** `ai-forge-design-design-system` · [Instruções completas](../design/design-system/SKILL.md)
@@ -1091,7 +1113,7 @@ $ai-forge-artifacts-pdf Extraia as tabelas deste PDF e confira os números impor
 
 ## Template de autoria
 
-[`ai-forge-template-stack-project-standards`](../template-stack/project-standards/SKILL.md) é um molde para criar uma stack. Ele fica fora da instalação e da descoberta, pois contém placeholders que precisam ser substituídos. Não conta entre as 45 skills instaláveis.
+[`ai-forge-template-stack-project-standards`](../template-stack/project-standards/SKILL.md) é um molde para criar uma stack. Ele fica fora da instalação e da descoberta, pois contém placeholders que precisam ser substituídos. Não conta entre as 46 skills instaláveis.
 
 ## Limites e manutenção
 

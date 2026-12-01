@@ -1,6 +1,6 @@
 # Arquitetura e organização das skills AI Forge
 
-O AI Forge reúne 45 skills instaláveis e 11 stacks. O template de autoria é distribuído para criar novas stacks, mas fica fora da descoberta e da instalação.
+O AI Forge reúne 46 skills instaláveis e 11 stacks. O template de autoria é distribuído para criar novas stacks, mas fica fora da descoberta e da instalação.
 
 ## Base e precedência
 

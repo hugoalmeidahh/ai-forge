@@ -2,7 +2,7 @@
 
 **Padrões e skills para agentes planejarem, desenvolverem e verificarem entregas com contexto de projeto.**
 
-O AI Forge reúne **45 skills instaláveis**, padrões para **11 stacks** e um CLI sem dependências de runtime. A base cobre arquitetura, clean code, segurança, experiência de produto e verificação, respeitando as convenções e as ferramentas reais de cada projeto.
+O AI Forge reúne **46 skills instaláveis**, padrões para **11 stacks** e um CLI sem dependências de runtime. A base cobre arquitetura, clean code, segurança, experiência de produto e verificação, respeitando as convenções e as ferramentas reais de cada projeto.
 
 [Catálogo completo das skills](docs/skills-overview.md) · [Apresentação online](https://hugoalmeidahh.github.io/ai-forge/) · [HTML no repositório](presentation.html) · [Licença MIT](LICENSE)
 
@@ -51,7 +51,7 @@ $ai-forge-backend-golang-new-module
 Crie o módulo de pedidos em Go/Chi, preservando os contratos e as regras deste projeto.
 ```
 
-Se essa sintaxe não estiver disponível, indique o ID ou o caminho do `SKILL.md` e peça sua leitura. O [catálogo completo](docs/skills-overview.md) traz finalidade, quando usar, entrega esperada, condições e exemplo para cada uma das 45 skills.
+Se essa sintaxe não estiver disponível, indique o ID ou o caminho do `SKILL.md` e peça sua leitura. O [catálogo completo](docs/skills-overview.md) traz finalidade, quando usar, entrega esperada, condições e exemplo para cada uma das 46 skills.
 
 Não é necessário escolher uma stack para toda tarefa:
 
@@ -75,7 +75,7 @@ node bin/forge.js context --stack backend-nestjs --skill new-module
 | Core | Storytelling, discovery, revisão FORGE, PRs, autoria de skills, configuração, escrita, updates, decisões, coordenação e worktrees |
 | Backend | Padrões e módulos em Go/Chi, NestJS e Node/Fastify; migrations e upgrade Prisma na stack NestJS |
 | Frontend | Padrões de stack, módulos React/Vue e uma camada compartilhada de UX, design, acessibilidade e performance |
-| Design | Design system, marca e assets como banners, ícones, posters e GIFs |
+| Design | Crítica visual e auditoria de UI/UX, design system, marca e assets como banners, ícones, posters e GIFs |
 | Qualidade | QA web e Android com evidências do comportamento real |
 | Integrações | Servidores MCP, APIs LLM e rotinas agendadas |
 | Artefatos | Documentos, planilhas, apresentações e PDF com ferramentas compatíveis disponíveis |
@@ -84,7 +84,7 @@ As 11 stacks são `backend-golang`, `backend-nestjs`, `backend-node`, `frontend-
 
 Os nomes seguem `ai-forge-<área>-<tecnologia-ou-finalidade>-<ação>`, omitindo partes redundantes. Exemplos: `ai-forge-backend-golang-new-module`, `ai-forge-core-code-review` e `ai-forge-quality-web-testing`.
 
-O `template-stack/` é um molde para autoria. Contém placeholders, não é instalado e não conta entre as 45 skills prontas.
+O `template-stack/` é um molde para autoria. Contém placeholders, não é instalado e não conta entre as 46 skills prontas.
 
 ## Como os padrões se combinam
 
