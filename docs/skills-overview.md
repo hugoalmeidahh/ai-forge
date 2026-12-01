@@ -1,6 +1,6 @@
 # AI Forge — overview e acesso às skills
 
-O AI Forge reúne **45 skills instaláveis** e padrões para **11 stacks**, mais um template de autoria. As skills são instruções e referências para agentes: definem como abordar o trabalho, quais contratos preservar e como verificar a entrega. As ferramentas de execução vêm do ambiente.
+O AI Forge reúne **46 skills instaláveis** e padrões para **11 stacks**, mais um template de autoria. As skills são instruções e referências para agentes: definem como abordar o trabalho, quais contratos preservar e como verificar a entrega. As ferramentas de execução vêm do ambiente.
 
 [README](../README.md) · [Apresentação HTML](../presentation.html) · [Licença MIT](../LICENSE) · [Licenças e atribuições](../THIRD_PARTY_NOTICES.md)
 
@@ -883,6 +883,28 @@ $ai-forge-design-visual-assets Crie um banner de apresentação seguindo esta ma
 
 ## Qualidade e evidências
 
+### Auditoria defensiva de segurança (experimental)
+
+**ID:** `ai-forge-security-audit` · [Instruções completas](../security/audit/SKILL.md)
+
+Inventaria endpoints e revisa controles de acesso, injeção e consumo de recursos.
+
+- **Quando usar:** É preciso avaliar a segurança de uma aplicação ou API pelo código e por evidências locais.
+- **Entrega esperada:** Mapa de cobertura, achados priorizados, limites e critérios de reteste.
+- **Condições e limites:** Sem sondagem externa, segredos ou carga. Controles fora do checkout ficam não verificados.
+
+**Carregar o contexto no checkout:**
+
+```bash
+node bin/forge.js context --skill ai-forge-security-audit
+```
+
+**Exemplo para um agente compatível:**
+
+```text
+$ai-forge-security-audit Audite o projeto.
+```
+
 ### QA de aplicações web
 
 **ID:** `ai-forge-quality-web-testing` · [Instruções completas](../quality/web-testing/SKILL.md)
@@ -1091,7 +1113,7 @@ $ai-forge-artifacts-pdf Extraia as tabelas deste PDF e confira os números impor
 
 ## Template de autoria
 
-[`ai-forge-template-stack-project-standards`](../template-stack/project-standards/SKILL.md) é um molde para criar uma stack. Ele fica fora da instalação e da descoberta, pois contém placeholders que precisam ser substituídos. Não conta entre as 45 skills instaláveis.
+[`ai-forge-template-stack-project-standards`](../template-stack/project-standards/SKILL.md) é um molde para criar uma stack. Ele fica fora da instalação e da descoberta, pois contém placeholders que precisam ser substituídos. Não conta entre as 46 skills instaláveis.
 
 ## Limites e manutenção
 

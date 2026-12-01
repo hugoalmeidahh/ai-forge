@@ -4,6 +4,8 @@ All notable changes to this package are documented here.
 
 ## Unreleased
 
+- Added an experimental defensive application security audit with endpoint coverage and evidence-based findings.
+
 ### AI Forge operational references
 
 - Kept skill instructions and product documentation focused on AI Forge capabilities and standards.

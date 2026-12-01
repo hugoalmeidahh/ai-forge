@@ -360,6 +360,16 @@
     "group": "design"
   },
   {
+    "path": "security/audit/SKILL.md",
+    "title": "Auditoria defensiva de segurança (experimental)",
+    "summary": "Inventaria endpoints e revisa controles de acesso, injeção e consumo de recursos.",
+    "when": "É preciso avaliar a segurança de uma aplicação ou API pelo código e por evidências locais.",
+    "result": "Mapa de cobertura, achados priorizados, limites e critérios de reteste.",
+    "prompt": "Audite o projeto.",
+    "requirement": "Sem sondagem externa, segredos ou carga. Controles fora do checkout ficam não verificados.",
+    "group": "quality"
+  },
+  {
     "path": "quality/web-testing/SKILL.md",
     "title": "QA de aplicações web",
     "summary": "Verifica jornadas, falhas, acessibilidade e regressões com estado renderizado e evidência.",

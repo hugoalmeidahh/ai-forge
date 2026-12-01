@@ -28,7 +28,7 @@ test('builds ordered context', async () => {
 test('validates repository layout and catalogs', async () => {
   const result = await validate();
   assert.equal(result.stacks, 11);
-  assert.equal(result.skills, 45);
+  assert.equal(result.skills, 46);
 });
 
 test('installs copies and refuses divergent overwrite', async () => {
