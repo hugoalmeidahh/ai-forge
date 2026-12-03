@@ -330,6 +330,16 @@
     "group": "frontend"
   },
   {
+    "path": "design/diagrams/SKILL.md",
+    "title": "Diagramas técnicos e de arquitetura",
+    "summary": "Cria diagramas em HTML com SVG inline e um design system editorial, com 52 tipos visuais, de arquitetura e sequência a ER, Sankey e Gantt.",
+    "when": "Você precisa explicar componentes, fluxos, estados, dados ou mudanças com um diagrama pronto para documentação ou apresentação.",
+    "result": "Arquivo HTML autocontido, verificado por scripts de geometria e acessibilidade, com exportação opcional para SVG, PNG ou PDF.",
+    "prompt": "Desenhe a arquitetura atual deste serviço usando somente os componentes e conexões confirmados no código e na documentação.",
+    "requirement": "Personalize o guia de estilo no primeiro uso do projeto; importações de draw.io, Mermaid, Excalidraw e PlantUML são redesenhadas, não convertidas.",
+    "group": "design"
+  },
+  {
     "path": "design/ui-ux-audit/SKILL.md",
     "title": "Crítica visual e auditoria de UI/UX (experimental)",
     "summary": "Examina composição e hierarquia de uma tela ou barreiras de usabilidade e acessibilidade em uma jornada web.",

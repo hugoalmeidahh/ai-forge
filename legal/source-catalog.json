@@ -581,6 +581,13 @@
       "sha256": "4210c05f59cec387bd412500daf033e6dc7bbde9709de8f1e5e61160f3db7f22",
       "decision": "adapt runtime-neutral decisions; preserve authority and evidence boundaries",
       "destination": "core/workspace-safety"
+    },
+    {
+      "collection": "ai-docs-skills",
+      "source": "diagram-design/SKILL.md",
+      "sha256": "6f1259d2807a105502184e8cbbce730ab3407259c892ea961c79cc0307e47faf",
+      "decision": "vendor unchanged; rename skill identifier only",
+      "destination": "design/diagrams"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # AI Forge — overview e acesso às skills
 
-O AI Forge reúne **46 skills instaláveis** e padrões para **11 stacks**, mais um template de autoria. As skills são instruções e referências para agentes: definem como abordar o trabalho, quais contratos preservar e como verificar a entrega. As ferramentas de execução vêm do ambiente.
+O AI Forge reúne **47 skills instaláveis** e padrões para **11 stacks**, mais um template de autoria. As skills são instruções e referências para agentes: definem como abordar o trabalho, quais contratos preservar e como verificar a entrega. As ferramentas de execução vêm do ambiente.
 
 [README](../README.md) · [Apresentação HTML](../presentation.html) · [Licença MIT](../LICENSE) · [Licenças e atribuições](../THIRD_PARTY_NOTICES.md)
 
@@ -813,6 +813,28 @@ $ai-forge-frontend-html-css-project-standards Revise esta página HTML/CSS quant
 
 ## Design e identidade
 
+### Diagramas técnicos e de arquitetura
+
+**ID:** `ai-forge-design-diagrams` · [Instruções completas](../design/diagrams/SKILL.md)
+
+Cria diagramas em HTML com SVG inline e um design system editorial, com 52 tipos visuais, de arquitetura e sequência a ER, Sankey e Gantt.
+
+- **Quando usar:** Você precisa explicar componentes, fluxos, estados, dados ou mudanças com um diagrama pronto para documentação ou apresentação.
+- **Entrega esperada:** Arquivo HTML autocontido, verificado por scripts de geometria e acessibilidade, com exportação opcional para SVG, PNG ou PDF.
+- **Condições e limites:** Personalize o guia de estilo no primeiro uso do projeto; importações de draw.io, Mermaid, Excalidraw e PlantUML são redesenhadas, não convertidas.
+
+**Carregar o contexto no checkout:**
+
+```bash
+node bin/forge.js context --skill ai-forge-design-diagrams
+```
+
+**Exemplo para um agente compatível:**
+
+```text
+$ai-forge-design-diagrams Desenhe a arquitetura atual deste serviço usando somente os componentes e conexões confirmados no código e na documentação.
+```
+
 ### Crítica visual e auditoria de UI/UX (experimental)
 
 **ID:** `ai-forge-design-ui-ux-audit` · [Instruções completas](../design/ui-ux-audit/SKILL.md)
@@ -1113,7 +1135,7 @@ $ai-forge-artifacts-pdf Extraia as tabelas deste PDF e confira os números impor
 
 ## Template de autoria
 
-[`ai-forge-template-stack-project-standards`](../template-stack/project-standards/SKILL.md) é um molde para criar uma stack. Ele fica fora da instalação e da descoberta, pois contém placeholders que precisam ser substituídos. Não conta entre as 46 skills instaláveis.
+[`ai-forge-template-stack-project-standards`](../template-stack/project-standards/SKILL.md) é um molde para criar uma stack. Ele fica fora da instalação e da descoberta, pois contém placeholders que precisam ser substituídos. Não conta entre as 47 skills instaláveis.
 
 ## Limites e manutenção
 
