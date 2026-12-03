@@ -4,6 +4,9 @@ All notable changes to this package are documented here.
 
 ## Unreleased
 
+- Added `ai-forge-design-diagrams`, a vendored copy of the MIT `diagram-design` 2.6 skill: 52 diagram types as self-contained HTML/SVG, draw.io/Mermaid/Excalidraw/PlantUML import, geometry and accessibility self-checks, and SVG/PNG/PDF export.
+- Added visual critique and a journey-based UI/UX audit for web interfaces with evidence, accessibility criteria and prioritized findings.
+
 ### AI Forge operational references
 
 - Kept skill instructions and product documentation focused on AI Forge capabilities and standards.

@@ -1,6 +1,6 @@
 # Arquitetura e organização das skills AI Forge
 
-O AI Forge reúne 45 skills instaláveis e 11 stacks. O template de autoria é distribuído para criar novas stacks, mas fica fora da descoberta e da instalação.
+O AI Forge reúne 47 skills instaláveis e 11 stacks. O template de autoria é distribuído para criar novas stacks, mas fica fora da descoberta e da instalação.
 
 ## Base e precedência
 
@@ -11,7 +11,7 @@ Os padrões compartilhados do AI Forge definem clean code, organização por dom
 | L0 | `standards/` | Regras compartilhadas de desenvolvimento e verificação |
 | Core | `core/` | Arquitetura, workflow, revisão FORGE, planejamento, escrita e entrega |
 | L2 | `backend-*` / `frontend-*` | Contratos e procedimentos da tecnologia |
-| Interface | `frontend/` / `design/` | UX, acessibilidade, performance, identidade e componentes |
+| Interface | `frontend/` / `design/` | UX, acessibilidade, performance, diagramas técnicos, identidade e componentes |
 | Qualidade | `quality/` | Verificação web e Android com evidências |
 | Integração | `integrations/` | MCP, APIs LLM e agendamento com limites e recuperação |
 | Artefatos | `artifacts/` | Documentos, planilhas, slides e PDF com ferramentas reais |

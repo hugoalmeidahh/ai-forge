@@ -19,10 +19,12 @@ Locate AI-Forge, identify the project stack, then load only the standards and sk
 | Outcome | Capability |
 |---|---|
 | Structure an idea or requirements | `ai-forge-core-storytelling`, then `ai-forge-core-po-discovery` when needed |
-| Architecture, endpoint or module | Selected stack's `project-standards` / `new-module` |
+| Implement or review service architecture, endpoints or modules | Selected stack's `project-standards` / `new-module` |
 | User journey, interface or visual redesign | `ai-forge-frontend-ui-engineering` plus actual stack standards |
 | Tokens/components or brand rules | `ai-forge-design-design-system` / `ai-forge-design-brand-guidelines` |
+| Technical or architecture diagrams | `ai-forge-design-diagrams` |
 | Banner, poster, icon, generative graphic or GIF | `ai-forge-design-visual-assets` |
+| Critique the visual hierarchy of an existing web screen or audit a journey for usability and accessibility barriers | `ai-forge-design-ui-ux-audit` |
 | Browser verification | `ai-forge-quality-web-testing` |
 | Code review | `ai-forge-core-code-review` plus relevant stack references |
 | MCP server or LLM application adapter | `ai-forge-integrations-mcp-server` / `ai-forge-integrations-llm-api` |
